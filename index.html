@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Történetek">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+<title>Magyar történetek</title>
+</head>
+<body>
+<header>
+  <button id="bToc" aria-label="Contents">☰</button>
+  <div id="title">Magyar történetek</div>
+  <button id="bSaved" aria-label="Saved words">★</button>
+  <button id="bSet" aria-label="Appearance">Aa</button>
+  <button id="bLang" aria-label="Translation language">EN</button>
+</header>
+<main id="main"><p>Loading…</p></main>
+<footer>
+  <button id="bPrev" aria-label="Previous story">‹</button>
+  <button id="bSent">Show current sentence's translation</button>
+  <button id="bNext" aria-label="Next story">›</button>
+</footer>
+<div id="shade" hidden></div>
+<div id="sheet" hidden role="dialog"></div>
+<script src="jszip.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
