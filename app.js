@@ -58,7 +58,7 @@ function leave(v){ view=v; closeSheet(); pos.read=v==='read'; store('pos',pos); 
 function showShelf(){
   leave('shelf');
   const n=Math.min(pos.ch+1,stories()), pct=Math.round(pos.ch/stories()*100);
-  main.innerHTML=`<div class="shelf"><button class="book" data-open><b>Magyar történetek</b><span>${stories()} történet</span></button>
+  main.innerHTML=`<div class="shelf"><button class="book" data-open aria-label="Magyar történetek"><img src="cover.jpg" alt="Magyar történetek"></button>
     <div class="plank"></div><div class="mut">${pos.opened?`Continue: story ${n} of ${stories()}`:'Tap the book to start'}</div>
     <div class="bar"><i style="width:${pct}%"></i></div></div>`;
 }
