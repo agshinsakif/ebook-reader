@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="black">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Történetek">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#000000">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="stylesheet" href="style.css">
@@ -15,18 +15,15 @@
 </head>
 <body>
 <header>
+  <button id="bHome" aria-label="Bookshelf">‹</button>
   <button id="bToc" aria-label="Contents">☰</button>
-  <div id="title">Magyar történetek</div>
+  <div id="title"></div>
+  <button id="bTr" aria-label="Show current sentence's translation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h10M8 3v2M11 5c-1 5-4 8-8 10M5 9c1 3 4 5 7 6M12 21l4.5-10L21 21M13.700 17.500h5.600"/></svg></button>
   <button id="bSaved" aria-label="Saved words">★</button>
   <button id="bSet" aria-label="Appearance">Aa</button>
   <button id="bLang" aria-label="Translation language">EN</button>
 </header>
 <main id="main"><p>Loading…</p></main>
-<footer>
-  <button id="bPrev" aria-label="Previous story">‹</button>
-  <button id="bSent">Show current sentence's translation</button>
-  <button id="bNext" aria-label="Next story">›</button>
-</footer>
 <div id="shade" hidden></div>
 <div id="sheet" hidden role="dialog"></div>
 <script src="jszip.min.js"></script>
