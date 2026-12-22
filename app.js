@@ -297,6 +297,7 @@ apply();
 (async()=>{
   try{
     data=await (await fetch('data.json')).json(); await readEpub();
+    await Promise.race([Promise.all([document.fonts.load('19px Literata','aő'),document.fonts.load('600 19px Literata','aő')]).catch(()=>{}),new Promise(r=>setTimeout(r,2000))]);
     pos.ch=Math.min(pos.ch||0,chapters.length-1); pos.sid=pos.sid||pos.at?.[pos.ch]||null;
     pos.opened=pos.opened||!!pos.read;
     pos.read ? openChapter(pos.ch,pos.sid) : showShelf();
